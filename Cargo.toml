@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = ["abi", "kernel", "user", "xtask"]
+default-members = ["xtask"]
+[profile.release]
+panic = "abort"
+debug-assertions = true
+overflow-checks = true
